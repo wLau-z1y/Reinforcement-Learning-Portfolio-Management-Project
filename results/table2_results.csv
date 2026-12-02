@@ -1,0 +1,9 @@
+Strategy,Cumulative Return,Annual Return,Annual Volatility,Sharpe Ratio,Max Drawdown
+Frozen PPO,32.79%,6.75%,12.61%,0.581,-14.65%
+Frozen A2C,13.77%,3.02%,13.14%,0.292,-22.41%
+Frozen DDPG,78.56%,14.29%,13.67%,1.046,-19.64%
+Rolling PPO,26.53%,5.57%,10.69%,0.561,-14.77%
+Rolling A2C,51.59%,10.06%,14.58%,0.731,-24.77%
+Rolling DDPG,67.45%,12.61%,16.49%,0.803,-25.24%
+DJIA,41.88%,8.39%,20.06%,0.503,-37.09%
+Ensemble,19.74%,4.24%,14.65%,0.357,-29.16%

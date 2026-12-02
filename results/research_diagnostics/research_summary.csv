@@ -1,0 +1,2 @@
+quarters,selection_accuracy,mean_selection_regret_percentage_points,model_switches,ensemble_total_transaction_cost,ensemble_total_traded_notional,ensemble_risk_trigger_count
+18,0.05555555555555555,2.4045342102719225,11,59181.07224,59181072.239999995,14
